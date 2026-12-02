@@ -57,7 +57,7 @@ return {
   "obsidian-nvim/obsidian.nvim",
   version = "*",
   lazy = false,
-  ft = "markdown",
+  -- ft = "markdown",
 
   dependencies = {
     "nvim-lua/plenary.nvim",

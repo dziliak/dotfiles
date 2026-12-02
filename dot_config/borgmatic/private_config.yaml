@@ -42,6 +42,7 @@ exclude_patterns:
     - '**/.cache/ipython'
     - '**/.Trash-1000'
     - '**/.trash'
+    - '**/.DS_Store'
 
 # Skip directories containing a CACHEDIR.TAG file
 exclude_caches: true
